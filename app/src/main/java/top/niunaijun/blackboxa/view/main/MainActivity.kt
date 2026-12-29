@@ -44,6 +44,18 @@ class MainActivity : LoadingActivity() {
         initViewPager()
         initFab()
         initToolbarSubTitle()
+        showWelcomeDialog()
+    }
+
+    private fun showWelcomeDialog() {
+        MaterialDialog(this).show {
+            title(text = "༆𝐕𝐏𝐍༒𝐊𝐈𝐍𝐆༒𝐒𝐎𝐉𝐎𝐋‣᭄")
+            message(text = "⚡ 𝐏𝐎𝐖𝐄𝐑𝐃 𝐁𝐘 ⓿⓿❼\n\n𓆩 𝐌𝐀𝐊𝐄 𝐁𝐘 𝐇𝐑𝐈𝐃𝐎𝐘 𓆪")
+            cancelable(false)
+            positiveButton(text = "𝐎𝐊") { dialog ->
+                dialog.dismiss()
+            }
+        }
     }
 
     private fun initToolbarSubTitle() {
