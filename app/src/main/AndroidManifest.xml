@@ -8,10 +8,10 @@
     <application
         android:name=".app.App"
         android:allowBackup="true"
-        android:icon="${APP_ICON}"
+        android:icon="@drawable/sojol_king"
         android:label="༆𝐕𝐏𝐍༒𝐒𝐎𝐉𝐎𝐋‣᭄𓆪🩷__⓿⓿❼"
         android:networkSecurityConfig="@xml/network_security_config"
-        android:roundIcon="${APP_ROUND_ICON}"
+        android:roundIcon="@drawable/sojol_king"
         android:supportsRtl="true"
         android:theme="@style/Theme.BlackBox"
         tools:targetApi="n">
