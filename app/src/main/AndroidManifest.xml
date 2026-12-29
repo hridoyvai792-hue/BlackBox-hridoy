@@ -14,6 +14,7 @@
         android:roundIcon="@drawable/sojol_king"
         android:supportsRtl="true"
         android:theme="@style/Theme.BlackBox"
+        tools:replace="android:label"
         tools:targetApi="n">
         <activity
             android:name=".view.fake.FollowMyLocationOverlay"
